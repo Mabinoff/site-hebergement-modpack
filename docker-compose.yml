@@ -1,0 +1,11 @@
+services:
+  modpacks:
+    build: .
+    ports:
+      - "8095:80"
+    env_file: .env
+    volumes:
+      - ./src:/var/www/html
+      - ./files:/var/www/html/files
+      - ./data:/var/www/data
+    restart: unless-stopped

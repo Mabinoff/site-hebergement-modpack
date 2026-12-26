@@ -1,0 +1,6 @@
+.env
+files/*
+data/*
+!files/.gitkeep
+!data/.gitkeep
+src/files/
